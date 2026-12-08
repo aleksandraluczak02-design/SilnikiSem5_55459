@@ -37,6 +37,7 @@ public class PlayerHealth : MonoBehaviour
 
     private void Die()
     {
+        Debug.Log("Death");
         Death?.Invoke();
     }
 }
