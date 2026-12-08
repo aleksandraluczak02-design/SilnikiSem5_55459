@@ -545,7 +545,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b190842b28e1e8940a4798e23e90a9d6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSession
-  player: {fileID: 3378239892747561676, guid: 62915fec17756d74eb71ac52d4b9b7e0, type: 3}
+  player: {fileID: 4870569397246037375}
 --- !u!114 &4239303845461973843
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -558,7 +558,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7ef55877989de9479b7c52db74965ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
-  LevelSequence: {fileID: 11400000, guid: 5079aa841e75a064fa32474e79adb418, type: 2}
+  LevelSequence: {fileID: 11400000, guid: 65e195f61a31cf543a77fd626718fd46, type: 2}
 --- !u!1 &6914644594799149977
 GameObject:
   m_ObjectHideFlags: 0

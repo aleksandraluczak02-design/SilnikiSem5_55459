@@ -23,4 +23,6 @@ public class PlayerCoins : MonoBehaviour
         coin += coinToAdd;
         OnCoinInnit?.Invoke(coin);
     }
+
+
 }
